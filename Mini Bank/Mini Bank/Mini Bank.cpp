@@ -5,6 +5,7 @@
 #include <fstream>
 #include <iomanip>
 #include <limits>
+#include <algorithm>
 using namespace std;
 
 const string file_name = "Client.txt";
@@ -686,4 +687,5 @@ void log_in() {
         cout << "Invalid username or password. Please try again." << endl;
         log_in(); // Retry login
     }
+
 }
