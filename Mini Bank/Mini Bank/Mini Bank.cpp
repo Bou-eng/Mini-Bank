@@ -1,4 +1,6 @@
-﻿#include <iostream>
+//main app
+
+#include <iostream>
 #include <string>
 #include <vector>
 #include <cctype>
